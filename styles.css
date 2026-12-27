@@ -1,0 +1,64 @@
+:root {
+  color-scheme: light;
+  font: 100%/1.6 system-ui, -apple-system, sans-serif;
+  color: #172344;
+  background: #f5f7fe;
+  --blue: #2749c3;
+  --muted: #465777;
+}
+* { box-sizing: border-box; }
+html { scroll-padding-top: 1rem; }
+body { margin: 0; }
+a { color: #2041ad; text-underline-offset: .22em; overflow-wrap: anywhere; }
+a:focus-visible { outline: 3px solid #2648c3; outline-offset: 4px; }
+.skip { position: absolute; top: .7rem; left: .7rem; padding: .6rem 1rem; background: white; transform: translateY(-180%); }
+.skip:focus { transform: none; }
+header, main, footer { width: min(100% - 2rem, 50rem); margin-inline: auto; }
+header { display: flex; justify-content: space-between; align-items: center; padding-block: 1.4rem; }
+.brand { font-size: 1.25rem; font-weight: 850; letter-spacing: -.05em; }
+.language { font-size: .9rem; font-weight: 700; }
+.hero {
+  background: #2444ac;
+  color: white;
+  padding: clamp(1.5rem, 5vw, 3rem);
+  border-radius: 1.6rem;
+}
+.hero p { color: #e8eeff; margin: .55rem 0 1.4rem; }
+h1, h2, h3 { line-height: 1.2; margin: 0; letter-spacing: -.04em; }
+h1 { font-size: clamp(2.15rem, 6vw, 3.4rem); }
+h2 { font-size: clamp(1.55rem, 4vw, 2rem); }
+h3 { margin-top: 1.55rem; font-size: 1.16rem; }
+p, ul { margin-block: .72rem; }
+ul { padding-left: 1.3rem; }
+nav { display: flex; flex-wrap: wrap; gap: .45rem; }
+nav a {
+  color: white;
+  background: #ffffff19;
+  border: 1px solid #ffffff72;
+  border-radius: .65rem;
+  padding: .55rem .8rem;
+  text-decoration: none;
+  font-weight: 650;
+}
+nav a:hover { background: #ffffff30; }
+nav a:focus-visible { outline-color: white; }
+.panel {
+  background: white;
+  border: 1px solid #dae2f8;
+  border-radius: 1.3rem;
+  margin-top: 1rem;
+  padding: clamp(1.2rem, 4vw, 2rem);
+}
+.account { border-top: 5px solid #ea8c89; }
+.button {
+  display: inline-block;
+  background: var(--blue);
+  color: white;
+  border-radius: .7rem;
+  font-weight: 700;
+  padding: .65rem 1rem;
+  margin: .35rem 0;
+  text-decoration: none;
+}
+.button:hover { background: #1d3790; }
+footer { padding-block: 1.6rem; color: var(--muted); font-size: .92rem; }
